@@ -1,0 +1,7 @@
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/cv1_carlos.pdf
+backend/cv2_ana.pdf
+.DS_Store

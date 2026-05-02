@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+cv1_carlos.pdf
+cv2_ana.pdf
