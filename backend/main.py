@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 import pdfplumber
 from groq import Groq
 
-load_dotenv()
+load_dotenv(override=True)
 
 app = FastAPI(title="Agente IA Reclutador")
 
@@ -96,7 +96,7 @@ Ensure the output is ONLY valid JSON. Example format:
                     "content": prompt
                 }
             ],
-            model="llama3-70b-8192",
+            model="llama-3.3-70b-versatile",
             temperature=0.2,
             response_format={"type": "json_object"}
         )

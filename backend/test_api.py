@@ -39,7 +39,7 @@ with open("cv1_carlos.pdf", "rb") as f1, open("cv2_ana.pdf", "rb") as f2:
         
         # Verificar si la petición fue exitosa
         if response.status_code == 200:
-            print("\n¡API funcionando correctamente! 🎉")
+            print("\n¡API funcionando correctamente!")
             print("\nRespuesta de la IA (Ranking):")
             result = response.json()
             print(json.dumps(result, indent=4, ensure_ascii=False))
